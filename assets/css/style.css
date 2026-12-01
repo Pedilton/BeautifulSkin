@@ -67,7 +67,7 @@ main a{
 main a:hover{text-decoration: underline;}
 
 .container{
-    background-image: url(/images/DRVZ1737.WEBP);
+    background-image: url(/assets/image/DRVZ1737.WEBP);
     margin: 12px 15px; 
     padding: 15px;
     border-radius: 15px;
@@ -132,6 +132,7 @@ footer > p{text-align: center;}
 
 .box{
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
 }
 
